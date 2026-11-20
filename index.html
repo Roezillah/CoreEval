@@ -109,6 +109,25 @@ const WATCHOUTS = [
   { id: "WO5", title: "Voice Of Customer (VOC) Integrity", points: 10, checks: ["VOC gaming of any kind occurs (anything additional beyond requesting feedback e.g. 'this for that')"] },
 ];
 
+const FOOD_SAFETY = [{"id":"FS1.01","code":"1.01","section":"Proper Health & Hygiene","title":"Brand/BU Employee Health Standard is posted visibly for team members.","significant":false,"severity":null},{"id":"FS1.02","code":"1.02","section":"Proper Health & Hygiene","title":"Team member must not be observed working with symptoms of illness or infection.","significant":true,"severity":null},{"id":"FS1.03","code":"1.03","section":"Proper Health & Hygiene","title":"Proper hand washing procedures followed.","significant":true,"severity":null},{"id":"FS1.04","code":"1.04","section":"Proper Health & Hygiene","title":"Hand washing sinks accessible, clean, functioning, in good repair, used only for hand washing, and includes posted hand washing signs.","significant":true,"severity":"Imminent Health Hazard"},{"id":"FS2.01","code":"2.01","section":"Proper Temperature Or Time Management","title":"Thermometers in use are calibrated.","significant":true,"severity":null},{"id":"FS2.02","code":"2.02","section":"Proper Temperature Or Time Management","title":"Cold holding and storage equipment temperature meets standard.","significant":false,"severity":null},{"id":"FS2.03","code":"2.03","section":"Proper Temperature Or Time Management","title":"Cold Temperature Controlled for Safety (TCS) Foods must be held ≤ 5°C (41°F).","significant":true,"severity":null},{"id":"FS2.04","code":"2.04","section":"Proper Temperature Or Time Management","title":"Hot holding and storage equipment temperature meets standard.","significant":false,"severity":null},{"id":"FS2.05","code":"2.05","section":"Proper Temperature Or Time Management","title":"Hot Temperature Controlled for Safety (TCS) Foods must be held ≥ 57°C (135°F).","significant":true,"severity":null},{"id":"FS2.06","code":"2.06","section":"Proper Temperature Or Time Management","title":"Time Controlled for Safety (TCS) Foods using only time for food safety must have documented procedures and be within the four-hour hold time.","significant":true,"severity":null},{"id":"FS2.07","code":"2.07","section":"Proper Temperature Or Time Management","title":"Frozen foods are thawed correctly.","significant":false,"severity":null},{"id":"FS2.08","code":"2.08","section":"Proper Temperature Or Time Management","title":"Cooling procedures are properly followed.","significant":true,"severity":null},{"id":"FS3.01","code":"3.01","section":"Proper Cooking Temperature","title":"Foods must be cooked or heated to the proper internal food safe temperature.","significant":true,"severity":null},{"id":"FS4.01","code":"4.01","section":"Control Expiration Dates & Shelf-Life","title":"Ingredients and products are correctly labeled with an expiration date and are not expired.","significant":true,"severity":null},{"id":"FS4.02","code":"4.02","section":"Control Expiration Dates & Shelf-Life","title":"Spoiled foods or ingredients are not in use and not for sale.","significant":true,"severity":null},{"id":"FS5.01","code":"5.01","section":"Prevent Contamination","title":"Food and packaging are properly stored and in good condition; damaged or donated products are segregated; team member food/medication segregated.","significant":false,"severity":null},{"id":"FS5.02","code":"5.02","section":"Prevent Contamination","title":"Utensils, smallwares, and food contact surfaces are properly cleaned, stored, air-dried, in good repair, and held properly when in use.","significant":false,"severity":null},{"id":"FS5.03","code":"5.03","section":"Prevent Contamination","title":"Cross contamination or conditions that could lead to cross contamination must not be present.","significant":true,"severity":null},{"id":"FS5.04","code":"5.04","section":"Prevent Contamination","title":"Team members meet grooming and personal hygiene standards and practices.","significant":false,"severity":null},{"id":"FS5.05","code":"5.05","section":"Prevent Contamination","title":"Single-use disposable food handling gloves and blue or brightly colored (non-flesh colored) bandages are available in the restaurant and used correctly.","significant":true,"severity":null},{"id":"FS5.06","code":"5.06","section":"Prevent Contamination","title":"Dish washing process set up and followed correctly, proper sanitizer concentration and test strips available.","significant":true,"severity":null},{"id":"FS5.07","code":"5.07","section":"Prevent Contamination","title":"Equipment is properly cleaned and free of excess debris, buildup.","significant":false,"severity":null},{"id":"FS5.08","code":"5.08","section":"Prevent Contamination","title":"Wiping cloths used and stored properly in a sanitizer bucket with correct concentration.","significant":true,"severity":null},{"id":"FS5.09","code":"5.09","section":"Prevent Contamination","title":"Cleaning supplies (e.g., mops, mop bucket, etc.) must be available and stored clean.","significant":false,"severity":null},{"id":"FS5.10","code":"5.10","section":"Prevent Contamination","title":"Restaurant BOH floors, walls, ceiling, vents/exhaust hoods, and shelving are clean.","significant":false,"severity":null},{"id":"FS5.11","code":"5.11","section":"Prevent Contamination","title":"Lighting sources are properly shielded or have shatter proof bulbs in areas where food, service utensils and equipment are stored or prepared.","significant":false,"severity":null},{"id":"FS5.12","code":"5.12","section":"Prevent Contamination","title":"Back flow is prevented at the sink sprayer and all hoses.","significant":false,"severity":null},{"id":"FS6.01","code":"6.01","section":"Prevent Pest Entry, Harborage & Activity","title":"Current and Approved Brand/BU Weekly Pest Walks must be completed and retained.","significant":false,"severity":null},{"id":"FS6.02","code":"6.02","section":"Prevent Pest Entry, Harborage & Activity","title":"Pest control devices evident and installed, maintained properly; service is evident and by an approved Pest Management Professional Vendor.","significant":false,"severity":null},{"id":"FS6.03","code":"6.03","section":"Prevent Pest Entry, Harborage & Activity","title":"Pest activity is prevented through elimination of harborage and pest points of entry. (Including outside storage sheds and landscaping.)","significant":false,"severity":null},{"id":"FS6.04","code":"6.04","section":"Prevent Pest Entry, Harborage & Activity","title":"Restaurant BOH floors, walls, ceiling, vents/exhaust hoods, and shelving are in good repair.","significant":false,"severity":null},{"id":"FS6.05","code":"6.05","section":"Prevent Pest Entry, Harborage & Activity","title":"Pest Infestation or Activity not present.","significant":true,"severity":"Food Safety Emergency"},{"id":"FS7.01","code":"7.01","section":"Restaurant Basics","title":"In regions where conducted, the most recent health department inspection report is available, and evidence is available that corrective actions against any Health Authority critical non-conformances has been completed.","significant":false,"severity":null},{"id":"FS7.02","code":"7.02","section":"Restaurant Basics","title":"As required by the Brand/BU or by regulation, at least 1 manager must have locally acceptable food handler certificate on file (e.g., Certified Food Protection Manager). Certificate must not be expired. Restaurant Team must have appropriate food safety certification on file where required by regulation.","significant":false,"severity":null},{"id":"FS7.03","code":"7.03","section":"Restaurant Basics","title":"Team member Brand/BU food safety training must be completed, and records retained.","significant":false,"severity":null},{"id":"FS7.04","code":"7.04","section":"Restaurant Basics","title":"Current and Approved Brand/BU Food Safety Checklists must be completed and retained.","significant":false,"severity":null},{"id":"FS7.05","code":"7.05","section":"Restaurant Basics","title":"Only approved ingredients or food evident.","significant":true,"severity":null},{"id":"FS7.06","code":"7.06","section":"Restaurant Basics","title":"Only approved equipment and smallwares in use.","significant":false,"severity":null},{"id":"FS7.07","code":"7.07","section":"Restaurant Basics","title":"Gaskets on refrigeration/freezer units, ice machines, hot holding units, or any other equipment that has gaskets are clean and in good repair.","significant":false,"severity":null},{"id":"FS7.08","code":"7.08","section":"Restaurant Basics","title":"Trash receptacles are of sufficient availability, capacity, cleaned, and maintained properly.","significant":false,"severity":null},{"id":"FS7.09","code":"7.09","section":"Restaurant Basics","title":"Three-compartment sink, prep sink, dishwasher or PowerSoak sink is functioning properly.","significant":false,"severity":null},{"id":"FS7.10","code":"7.10","section":"Restaurant Basics","title":"Approved chemicals are properly labeled, stored, and handled correctly.","significant":false,"severity":null},{"id":"FS7.11","code":"7.11","section":"Restaurant Basics","title":"Restaurant has electric power or an alternate power source available for use.","significant":true,"severity":"Imminent Health Hazard"},{"id":"FS7.12","code":"7.12","section":"Restaurant Basics","title":"Hot water ≥ 49°C (120°F) is available in the kitchen as measured at any sink providing hot water other than a handwash sink.","significant":true,"severity":"Food Safety Emergency / Imminent Health Hazard"},{"id":"FS7.13","code":"7.13","section":"Restaurant Basics","title":"Minimum of one functioning toilet available in the facility for team member use.","significant":true,"severity":"Imminent Health Hazard"},{"id":"FS7.14","code":"7.14","section":"Restaurant Basics","title":"Drains not clogged and functioning properly.","significant":true,"severity":"Imminent Health Hazard"},{"id":"FS7.15","code":"7.15","section":"Restaurant Basics","title":"Water is from an approved source.","significant":true,"severity":"Imminent Health Hazard"}];
+const FS_SECTIONS = ["Proper Health & Hygiene","Proper Temperature Or Time Management","Proper Cooking Temperature","Control Expiration Dates & Shelf-Life","Prevent Contamination","Prevent Pest Entry, Harborage & Activity","Restaurant Basics"];
+
+function calcFS(responses) {
+  var failed = FOOD_SAFETY.filter(function(i) { return responses[i.id] && responses[i.id].status === "fail"; });
+  var significant = failed.filter(function(i) { return i.significant; }).length;
+  return {
+    answered: FOOD_SAFETY.filter(function(i) { return responses[i.id] && responses[i.id].status; }).length,
+    total: FOOD_SAFETY.length, failed: failed, deviations: failed.length, significant: significant,
+    atStandard: failed.length <= 9 && significant === 0
+  };
+}
+
+function tabMatches(c, id) {
+  if (id === "foodsafety") return c.type === "food";
+  if (id === "watchouts") return c.type === "watchout";
+  return !!(c.data && c.data.category === id);
+}
+
 function getSpeedScore(minutes, seconds) {
   var totalSeconds = (minutes * 60) + Number(seconds);
   if (totalSeconds <= 240) return 5;
@@ -252,6 +271,27 @@ function CategoryProgress(props) {
           <div className="h-full bg-red-500 rounded-full transition-all duration-500" style={{ width: (WATCHOUTS.filter(function(w) { return responses[w.id] && responses[w.id].status; }).length / WATCHOUTS.length * 100) + "%" }} />
         </div>
       </button>
+      {(function() {
+        var fs = calcFS(responses);
+        return (
+          <button onClick={function() { if (props.onSelect) props.onSelect("foodsafety"); }} className="text-left bg-white border rounded-xl p-3 transition-all" style={props.activeId === "foodsafety" ? { borderColor: "#0d9488", boxShadow: "inset 0 0 0 1.5px #0d9488" } : undefined}>
+            <div className="flex items-center gap-2 mb-1.5">
+              <div className="w-2 h-2 rounded-full" style={{ backgroundColor: "#0d9488" }} />
+              <span className="text-xs font-semibold text-zinc-700 truncate">Food Safety</span>
+            </div>
+            <div className="flex items-end justify-between">
+              <div>
+                <span className="text-lg font-bold text-zinc-900">{fs.deviations}</span>
+                <span className="text-xs text-zinc-400 ml-1">deviations</span>
+              </div>
+              <span className="text-[10px] text-zinc-400">{fs.answered}/{fs.total}</span>
+            </div>
+            <div className="mt-1.5 h-1 bg-zinc-100 rounded-full overflow-hidden">
+              <div className="h-full rounded-full transition-all duration-500" style={{ width: (fs.answered / fs.total * 100) + "%", backgroundColor: "#0d9488" }} />
+            </div>
+          </button>
+        );
+      })()}
       {props.trailing}
     </div>
   );
@@ -603,6 +643,66 @@ function WatchoutItem(props) {
   );
 }
 
+function FoodSafetyItem(props) {
+  var item = props.item, response = props.response || {}, onUpdate = props.onUpdate, cardMode = props.cardMode || false;
+  var notes = useState(response.notes || "");
+  var status = response.status;
+  var setStatus = function(s) { onUpdate(item.id, { status: s, notes: notes[0] }); };
+  var border = status === "fail" ? "border-red-300 bg-red-50" : status === "pass" ? "border-emerald-300 bg-emerald-50/40" : "border-zinc-200 bg-white";
+  return (
+    <div className={"border rounded-2xl transition-all " + (cardMode ? "border-2 p-5 " : "rounded-xl p-4 ") + border}>
+      <div className="flex items-start gap-2 mb-3">
+        <span className="text-[10px] font-mono font-bold text-zinc-400 bg-zinc-100 px-1.5 py-0.5 rounded flex-shrink-0">{item.code}</span>
+        <div className="flex-1 min-w-0">
+          <p className={(cardMode ? "text-base" : "text-sm") + " font-semibold text-zinc-900 leading-tight"}>{item.title}</p>
+          {item.significant && <p className="text-[11px] font-bold text-red-600 mt-1 uppercase">Significant{item.severity ? " / " + item.severity : ""}</p>}
+        </div>
+      </div>
+      <div className="flex gap-2">
+        <button onClick={function() { setStatus("pass"); }} className={"flex-1 py-2.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-1.5 transition-all " + (status === "pass" ? "bg-emerald-500 text-white" : "bg-zinc-100 text-zinc-500")}><I.Check className="w-4 h-4" /> Yes</button>
+        <button onClick={function() { setStatus("fail"); }} className={"flex-1 py-2.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-1.5 transition-all " + (status === "fail" ? "bg-red-500 text-white" : "bg-zinc-100 text-zinc-500")}><I.X className="w-4 h-4" /> No</button>
+      </div>
+      <textarea value={notes[0]} onChange={function(e) { notes[1](e.target.value); }} onBlur={function() { if (status) onUpdate(item.id, { status: status, notes: notes[0] }); }} placeholder="Add notes..." className="w-full h-14 text-sm border rounded-lg p-2 resize-none mt-3" />
+    </div>
+  );
+}
+
+function FoodSafetySummary(props) {
+  var fs = calcFS(props.responses);
+  if (fs.answered === 0) return null;
+  return (
+    <div className="bg-white border border-zinc-200 rounded-2xl p-4 space-y-3">
+      <div className="flex items-center justify-between">
+        <h3 className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Food Safety</h3>
+        <span className={"text-xs font-bold " + (fs.atStandard ? "text-emerald-600" : "text-red-600")}>{fs.atStandard ? "AT STANDARD" : "UNDERPERFORMING"}</span>
+      </div>
+      <div className="grid grid-cols-3 gap-2 text-center">
+        <div><p className="text-[10px] text-zinc-400 uppercase">Deviations</p><p className={"text-lg font-bold " + (fs.deviations > 9 ? "text-red-600" : "text-zinc-800")}>{fs.deviations}</p></div>
+        <div><p className="text-[10px] text-zinc-400 uppercase">Significant</p><p className={"text-lg font-bold " + (fs.significant > 0 ? "text-red-600" : "text-zinc-800")}>{fs.significant}</p></div>
+        <div><p className="text-[10px] text-zinc-400 uppercase">Answered</p><p className="text-lg font-bold text-zinc-800">{fs.answered}/{fs.total}</p></div>
+      </div>
+      {fs.failed.length > 0 && (
+        <div className="border-t border-zinc-100 pt-3 space-y-1.5">
+          {fs.failed.map(function(i) {
+            var n = props.responses[i.id] && props.responses[i.id].notes;
+            return (
+              <div key={i.id} className="flex items-start gap-2 text-xs">
+                <I.X className="w-4 h-4 text-red-500 flex-shrink-0" />
+                <div className="min-w-0">
+                  <p className="text-zinc-700 leading-tight"><span className="font-mono text-zinc-400">{i.code}</span> {i.title}</p>
+                  {i.significant && <p className="text-[10px] font-bold text-red-600 uppercase mt-0.5">Significant{i.severity ? " / " + i.severity : ""}</p>}
+                  {n && <p className="text-[10px] text-blue-500 italic mt-0.5">{n}</p>}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      <p className="text-[10px] text-zinc-400">At Standard: 9 or fewer deviations and no significant deviation.</p>
+    </div>
+  );
+}
+
 function HomePage(props) {
   var storeNumber = useState("");
   var evaluatorName = useState("");
@@ -739,19 +839,29 @@ function EvaluatePage(props) {
   var activeItems = LINE_ITEMS.filter(function(i) { return i.category === activeTab[0]; });
   var grouped = {};
   activeItems.forEach(function(item) { if (!grouped[item.subcategory]) grouped[item.subcategory] = []; grouped[item.subcategory].push(item); });
-  var totalItems = LINE_ITEMS.length + WATCHOUTS.length;
-  var answeredItems = LINE_ITEMS.filter(function(i) { return responses[0][i.id] && responses[0][i.id].status; }).length + WATCHOUTS.filter(function(w) { return responses[0][w.id] && responses[0][w.id].status; }).length;
-  var TABS = CATEGORIES.map(function(c) { return { id: c.id, label: c.name, color: c.color }; }).concat([{ id: "watchouts", label: "Watch-Outs", color: "#ef4444" }]);
+  var totalItems = LINE_ITEMS.length + WATCHOUTS.length + FOOD_SAFETY.length;
+  var answeredItems = LINE_ITEMS.filter(function(i) { return responses[0][i.id] && responses[0][i.id].status; }).length + WATCHOUTS.filter(function(w) { return responses[0][w.id] && responses[0][w.id].status; }).length + FOOD_SAFETY.filter(function(f) { return responses[0][f.id] && responses[0][f.id].status; }).length;
+  var TABS = CATEGORIES.map(function(c) { return { id: c.id, label: c.name, color: c.color }; }).concat([{ id: "watchouts", label: "Watch-Outs", color: "#ef4444" }, { id: "foodsafety", label: "Food Safety", color: "#0d9488" }]);
 
   var allCards = useMemo(function() {
-    return LINE_ITEMS.map(function(i) { return { type: "item", data: i }; }).concat(WATCHOUTS.map(function(w) { return { type: "watchout", data: w }; }));
+    return LINE_ITEMS.map(function(i) { return { type: "item", data: i }; }).concat(WATCHOUTS.map(function(w) { return { type: "watchout", data: w }; })).concat(FOOD_SAFETY.map(function(f) { return { type: "food", data: f }; }));
   }, []);
   var currentCard = allCards[cardIndex[0]];
 
   useEffect(function() {
+    var focus = localStorage.getItem("core_focus");
+    if (!focus) return;
+    localStorage.removeItem("core_focus");
+    var idx = allCards.findIndex(function(c) { return c.data && c.data.id === focus; });
+    if (idx < 0) return;
+    cardIndex[1](idx);
+    viewMode[1]("card");
+  }, []);
+
+  useEffect(function() {
     if (viewMode[0] === "card" && currentCard) {
       if (currentCard.type === "item") activeTab[1](currentCard.data.category);
-      else activeTab[1]("watchouts");
+      else activeTab[1](currentCard.type === "food" ? "foodsafety" : "watchouts");
     }
   }, [cardIndex[0], viewMode[0]]);
 
@@ -761,7 +871,7 @@ function EvaluatePage(props) {
 
   var switchToCardMode = function() {
     var firstIdx = allCards.findIndex(function(c) {
-      return activeTab[0] === "watchouts" ? c.type === "watchout" : c.data && c.data.category === activeTab[0];
+      return tabMatches(c, activeTab[0]);
     });
     cardIndex[1](firstIdx >= 0 ? firstIdx : 0);
     viewMode[1]("card");
@@ -770,7 +880,7 @@ function EvaluatePage(props) {
   var selectSection = function(id) {
     activeTab[1](id);
     if (viewMode[0] === "card") {
-      var idx = allCards.findIndex(function(c) { return id === "watchouts" ? c.type === "watchout" : c.data && c.data.category === id; });
+      var idx = allCards.findIndex(function(c) { return tabMatches(c, id); });
       cardIndex[1](idx >= 0 ? idx : 0);
     }
   };
@@ -807,17 +917,30 @@ function EvaluatePage(props) {
         {viewMode[0] === "card" ? (
           <div className="space-y-4">
             <div className="flex items-center justify-between text-xs text-zinc-400">
-              <span>{currentCard && currentCard.type === "watchout" ? "Watch-Out" : currentCard && currentCard.data.subcategory}</span>
+              <span>{currentCard && currentCard.type === "watchout" ? "Watch-Out" : currentCard && currentCard.type === "food" ? "Food Safety · " + currentCard.data.section : currentCard && currentCard.data.subcategory}</span>
               <span className="font-semibold">{cardIndex[0] + 1} / {allCards.length}</span>
             </div>
             {currentCard && currentCard.type === "item" ? (
               <ChecklistItem key={currentCard.data.id} item={currentCard.data} response={responses[0][currentCard.data.id]} onUpdate={handleUpdateSimple} cardMode={true} />
             ) : currentCard && currentCard.type === "watchout" ? (
               <WatchoutItem key={currentCard.data.id} watchout={currentCard.data} response={responses[0][currentCard.data.id]} onUpdate={handleUpdateSimple} cardMode={true} />
+            ) : currentCard && currentCard.type === "food" ? (
+              <FoodSafetyItem key={currentCard.data.id} item={currentCard.data} response={responses[0][currentCard.data.id]} onUpdate={handleUpdateSimple} cardMode={true} />
             ) : null}
           </div>
         ) : (
-          activeTab[0] === "watchouts" ? (
+          activeTab[0] === "foodsafety" ? (
+            <div className="space-y-2">
+              {FS_SECTIONS.map(function(section) {
+                return (
+                  <div key={section} className="space-y-2">
+                    <h3 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mt-2">{section}</h3>
+                    {FOOD_SAFETY.filter(function(f) { return f.section === section; }).map(function(f) { return <FoodSafetyItem key={f.id} item={f} response={responses[0][f.id]} onUpdate={handleUpdateSimple} />; })}
+                  </div>
+                );
+              })}
+            </div>
+          ) : activeTab[0] === "watchouts" ? (
             <div className="space-y-2">
               <h3 className="text-xs font-bold text-zinc-400 uppercase tracking-wider mt-2">Watch-Outs (10 pts each)</h3>
               {WATCHOUTS.map(function(wo) { return <WatchoutItem key={wo.id} watchout={wo} response={responses[0][wo.id]} onUpdate={handleUpdateSimple} />; })}
@@ -1078,6 +1201,7 @@ function ReportPage(props) {
             </div>
           </div>
         </div>
+        <FoodSafetySummary responses={responses} />
         <div className="space-y-3">
           <h3 className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Category Breakdown</h3>
           {CATEGORIES.map(function(cat) {
@@ -1146,7 +1270,16 @@ function ReportPage(props) {
           {(function() {
             var unanswered = LINE_ITEMS.filter(function(i) { return !responses[i.id] || !responses[i.id].status; });
             if (unanswered.length === 0) return null;
-            return <div className="bg-amber-50 border border-amber-200 rounded-xl p-4"><p className="text-sm font-semibold text-amber-800">{unanswered.length} items not yet evaluated</p><p className="text-xs text-amber-600 mt-1">Return to the evaluation to complete all line items.</p></div>;
+            var first = unanswered[0];
+            return (
+              <button type="button" onClick={function() { localStorage.setItem("core_focus", first.id); props.go("evaluate"); }} className="w-full text-left bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-center gap-2">
+                <div className="flex-1 min-w-0">
+                  <p className="text-sm font-semibold text-amber-800">{unanswered.length} items not yet evaluated</p>
+                  <p className="text-xs text-amber-600 mt-1">Tap to evaluate {first.code} — {first.title}</p>
+                </div>
+                <I.Right className="w-4 h-4 text-amber-500 flex-shrink-0" />
+              </button>
+            );
           })()}
         </div>
       </div>
